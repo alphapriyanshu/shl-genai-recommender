@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sentence-transformers
+chromadb
+beautifulsoup4
+requests
+pandas
+numpy
+scikit-learn
+tf-keras
+torch
